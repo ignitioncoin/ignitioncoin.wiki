@@ -57,7 +57,6 @@ getcheckpoint
 ***
 getconnectioncount
 ***
-***
 getdifficulty
 ***
 getinfo
@@ -120,7 +119,7 @@ listsinceblock ( "blockhash" target-confirmations includeWatchonly)
 ***
 liststealthaddresses [show_secrets=0]
 ***
-listtransactions ( "account" count from includeWatchonly)
+listtransactions ("account" count from includeWatchonly)
 ***
 listunspent [minconf=1] [maxconf=9999999]  ["address",...]
 ***
@@ -166,7 +165,7 @@ settxfee amount
 ***
 signmessage "Ignitionaddress" "message"
 ***
-signrawtransaction <hex string> [{"txid":txid,"vout":n,"scriptPubKey":hex,"redeemScript":hex},...] [<privatekey1>,...] [sighashtype="ALL"]
+signrawtransaction <hex string> [{"txid":txid,"vout":n,"scriptPubKey":hex,"redeemScript":hex},...] [<privatekey1>,...][sighashtype="ALL"]
 ***
 smsgaddkey <address> <pubkey>
 ***
@@ -180,7 +179,7 @@ smsggetpubkey <address>
 ***
 smsginbox [all|unread|clear]
 ***
-smsglocalkeys [whitelist|all|wallet|recv <+/-> <address>|anon <+/-> <address>]
+smsglocalkeys `[whitelist|all|wallet|recv <+/-> <address>|anon <+/-> <address>]`
 ***
 smsgoptions [list|set <optname> <value>]
 ***
