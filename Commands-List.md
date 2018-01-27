@@ -1,0 +1,1 @@
+Ignitiond has many commands you can run, here is a growing list of commands and their explanations:
