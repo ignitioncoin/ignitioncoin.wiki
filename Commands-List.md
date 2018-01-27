@@ -161,25 +161,47 @@ sendtostealthaddress <stealth_address> <amount> [comment] [comment-to] [narratio
 setaccount "Ignitionaddress" "account"
 ***
 setban "ip(/netmask)" "add|remove" (bantime) (absolute)
-***settxfee amount
+***
+settxfee amount
+***
 signmessage "Ignitionaddress" "message"
+***
 signrawtransaction <hex string> [{"txid":txid,"vout":n,"scriptPubKey":hex,"redeemScript":hex},...] [<privatekey1>,...] [sighashtype="ALL"]
+***
 smsgaddkey <address> <pubkey>
+***
 smsgbuckets [stats|dump]
+***
 smsgdisable
+***
 smsgenable
+***
 smsggetpubkey <address>
+***
 smsginbox [all|unread|clear]
+***
 smsglocalkeys [whitelist|all|wallet|recv <+/-> <address>|anon <+/-> <address>]
+***
 smsgoptions [list|set <optname> <value>]
+***
 smsgoutbox [all|clear]
+***
 smsgscanbuckets
+***
 smsgscanchain
+***
 smsgsend <addrFrom> <addrTo> <message>
+***
 smsgsendanon <addrTo> <message>
+***
 spork <name> [<value>]
+***
 stop
+***
 submitblock <hex data> [optional-params-obj]
+***
 validateaddress <Ignitionaddress>
+***
 validatepubkey <Harvestpubkey>
+***
 verifymessage <Ignitionaddress> <signature> <message>
