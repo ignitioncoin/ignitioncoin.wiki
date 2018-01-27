@@ -46,7 +46,6 @@ getblock <hash> [txinfo]
 ***
 getblockbynumber <number> [txinfo]
 ***
-***
 getblockcount
 ***
 getblockhash <index>
