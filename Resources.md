@@ -3,6 +3,9 @@
 
 [Explorer](http://explorer.ignitioncoin.org/)
 
+### Coin Market Cap ###
+https://coinmarketcap.com/currencies/ignition/
+
 ### Master Node Rankings ###
 https://masternodes.online/currencies/IC/
 
