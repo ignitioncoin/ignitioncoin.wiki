@@ -17,6 +17,9 @@ clearbanned
 createmultisig nrequired ["key",...]
 ***
 createrawtransaction [{"txid":txid,"vout":n},...] {address:amount,...}
+
+Example Usage: createrawtransaction '[{"txid":"1191cdd4a19ca708331e9b8e5ce89e096149a32311a0fdc46290359bf8bd01e8","vout":0}]' '{"iecd348GTuV11hYKzXpj3kCWrVb8hY8VVV":1.7}'
+
 ***
 darksend <Ignitionaddress> <amount>
 ***
