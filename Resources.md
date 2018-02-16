@@ -14,6 +14,8 @@ https://mnrank.com
 https://masternodes.pro
 
 ### Exchanges ###
+https://cryptopia.co.nz
+
 https://crypto-bridge.org
 
 https://stocks.exchange
