@@ -65,9 +65,11 @@ You can do this step at anytime, or use alternative firewall software, etc - if 
 
 `git clone https://github.com/ignitioncoin/ignitioncoin`
 
-sudo apt-get -y install build-essential libssl-dev libdb++-dev libboost-all-dev libcrypto++-dev libqrencode-dev libminiupnpc-dev libgmp-dev libgmp3-dev autoconf autogen automake libtool
+`sudo apt-get -y install build-essential libssl-dev libdb++-dev libboost-all-dev libcrypto++-dev libqrencode-dev libminiupnpc-dev libgmp-dev libgmp3-dev autoconf autogen automake libtool`
 
-`cd ~/Ignitioncoin/src make -f makefile.unix`
+`cd ~/Ignitioncoin/src` 
+
+`make -f makefile.unix`
 
 (this step takes a while, make sure it does not give you an error message at the end).
 Now let’s go to the local wallet.
@@ -119,10 +121,8 @@ Back to the MASTERNODES tab you should see the entry you have just created. If n
 # Back to the VPS setup.
 
 Once completed, to see if the wallet is ready you can type:
- 
-`cd /`
 
-`cd /usr/local/bin/`
+`cd ~/ignitioncoin/bins/`
 
 `ls`
 
@@ -163,9 +163,7 @@ Then paste this into it:
 
 Now restart the wallet again.
 
-`cd /`
-
-`cd /usr/local/bin/`
+`cd ~/ignitioncoin/bins/`
 
 `./Ignitiond -daemon`
 
@@ -189,9 +187,9 @@ If you received message other than masternode started successfully (or anything 
 
 After you receive message masternode started successfully back to your VPS and run:
 
-`cd /`
+`cd ~/ignitioncoin/bins/`
 
-`./usr/local/bin/Ignitiond masternode status`
+`./Ignitiond masternode status`
 
 Check on the “status” it should said/wrote 9. Other than 9 means the masternode has not been started successfully no matter what your local wallet status said. 
 
@@ -237,6 +235,3 @@ If you don’t get “status” : 9 in your VPS;
     _8 - MASTERNODE SYNC IN PROCESS_
 
     _9 - MASTERNODE REMOTELY ENABLED_
-
-
-
