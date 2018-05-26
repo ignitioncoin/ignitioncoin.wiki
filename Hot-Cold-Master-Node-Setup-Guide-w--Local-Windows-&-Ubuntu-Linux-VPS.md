@@ -113,7 +113,7 @@ Click OK. Restart wallet.
 
 This will create a file masternode.conf in your app data folder (press Win Logo + R then enter %appdata%) with with sequence;
 
-_	vpsIP:MNport privkey TxHash index RewardAddress:%reward_
+_vpsIP:MNport privkey TxHash index RewardAddress:%reward_
 
 Back to the MASTERNODES tab you should see the entry you have just created. If not you can try click update at the bottom.
 
@@ -122,7 +122,7 @@ Back to the MASTERNODES tab you should see the entry you have just created. If n
 
 Once completed, to see if the wallet is ready you can type:
 
-`cd ~/ignitioncoin/bins/`
+`cd ~/ignitioncoin/bin/`
 
 `ls`
 
@@ -163,7 +163,7 @@ Then paste this into it:
 
 Now restart the wallet again.
 
-`cd ~/ignitioncoin/bins/`
+`cd ~/ignitioncoin/bin/`
 
 `./Ignitiond -daemon`
 
@@ -187,7 +187,7 @@ If you received message other than masternode started successfully (or anything 
 
 After you receive message masternode started successfully back to your VPS and run:
 
-`cd ~/ignitioncoin/bins/`
+`cd ~/ignitioncoin/bin/`
 
 `./Ignitiond masternode status`
 
