@@ -14,11 +14,19 @@ Launching VPS & Updating Once you purchased a fresh VPS with Ubuntu 16.04, and y
 
 If you want more security you can create a new user (optional but recommended): 
 
-`adduser newUsername usermod -aG`
+* Open a shell prompt.
 
-`sudo newUsername`
+* If you are not logged in as root, type the command `su -` and enter the root password.
 
-After this command is run, exit and return to your ssh client and log in again with this new user.
+* Type `useradd` followed by a space and the username for the new account you are creating at the command line (for example, useradd jsmith). Press [Enter]. Often, usernames are variations on the user's name, such as jsmith for John Smith. User account names can be anything from the user's name, initials, or birthplace to something more creative.
+
+* Type `passwd` followed by a space and the username again (for example, passwd jsmith).
+
+* At the New password: prompt enter a password for the new user and press [Enter].
+
+* At the Retype new password: prompt, enter the same password to confirm your selection.
+
+* After this command is run, exit and return to your ssh client and log in again with this new user.
  
 ## Making swapfile (Only Required When RAM is <1024MB on the VPS):
 
