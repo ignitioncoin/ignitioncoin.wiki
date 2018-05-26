@@ -136,10 +136,10 @@ Once completed, to see if the wallet is ready you can type:
 
 `ls`
 
-See if there is a file Ignitiond. Or you can use winSCP to browse into that folder and edit the later Ignition.conf.
+See if there is a file ignitiond. Or you can use winSCP to browse into that folder and edit the later Ignition.conf.
 Then type...
 
-`./Ignitiond -daemon`
+`./ignitiond -daemon`
 
 It should say – It is recommended you use the following random password: etc… And exit normally, it wants you to set a user and password in the configuration file – 
 To do this, type these commands:
@@ -175,12 +175,12 @@ Now restart the wallet again.
 
 `cd ~/ignitioncoin/bin/`
 
-`./Ignitiond -daemon`
+`./ignitiond -daemon`
 
 You should see server starting, and let it sync for a while.
 To check the status of your masternode, press enter to get command line:
 
-`./Ignitiond getinfo`
+`./ignitiond getinfo`
 
 Once the block number is the same a what you can see in the help-debug window information of your synced local wallet or on the block explorer, it means your vps wallet is synced.
 
@@ -199,7 +199,7 @@ After you receive message masternode started successfully back to your VPS and r
 
 `cd ~/ignitioncoin/bin/`
 
-`./Ignitiond masternode status`
+`./ignitiond masternode status`
 
 Check on the “status” it should said/wrote 9. Other than 9 means the masternode has not been started successfully no matter what your local wallet status said. 
 
@@ -226,7 +226,7 @@ If you don’t get “status” : 9 in your VPS;
 
 # TIPS
 * To automatically lock your masternode collateral you can add **mnconflock=1** entry in your local Ignition.conf
-* This is what every "status" code means when you type "Ignitiond masternode status"
+* This is what every "status" code means when you type "./ignitiond masternode status"
 
      _0 - MASTERNODE NOT PROCESSED_
 
