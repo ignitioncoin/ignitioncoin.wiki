@@ -53,11 +53,13 @@ Save the file and exit – to exit and save, hit CTRL X
 ## Firewall 
 You can do this step at anytime, or use alternative firewall software, etc - if not working, skip.
 
-`sudo apt-get ufw`
+`sudo apt-get install ufw`
 
 `sudo ufw allow OpenSSH`
 
-`sudo ufw allow 44144-44145`
+`sudo ufw allow 44144`
+
+`sudo ufw allow 44145`
 
 `sudo ufw default deny incoming`
 
