@@ -16,6 +16,10 @@ https://masternodes.pro
 ### Exchanges ###
 https://cryptopia.co.nz
 
+https://coinexchange.io
+
 https://crypto-bridge.org
 
 https://stocks.exchange
+
+https://bitebtc.com
