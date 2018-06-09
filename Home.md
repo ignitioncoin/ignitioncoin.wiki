@@ -1,7 +1,31 @@
-Welcome to the ignitioncoin wiki!
+Welcome to the IgnitionCoin wiki!
 
-Everyone is free to contribute to improving this wiki, with explanations, definitions, tutorials, and more. If you would like to contribute, join our Discord and post your page into the Community Projects channel here: https://discord.gg/FaABYNM
+### **IgnitionCoin is the next generation of store of value on the Blockchain.**
 
-This is a work in progress, please be patient while we add information!
+IC has a limited supply of 5,000,000 IC.
+This coin is triple-hybrid. That means IgnitionCoin's network blocks are generated on PoW, PoS and Masternodes.
+IC has a block time of 2 mins, each block 20 MB and the mining algo is Scrypt.
+Minimum number of coins to stake is 1 IC with staking age ~30 mins. Masternode collateral is 3000 IC.
 
-[Hot-Cold Masternode Setup Guide](https://github.com/ignitioncoin/ignitioncoin/wiki/Hot-Cold-Master-Node-Setup-Guide-w--Local-Windows-&-Ubuntu-Linux-VPS)
+Listed on exchanges:
+[Cryptopia](https://www.cryptopia.co.nz/Exchange/?market=IC_BTC)
+[CryptoBridge](https://crypto-bridge.org)
+[Coinexchange](https://www.coinexchange.io/market/IC/BTC)
+[Stocks.Exchange](https://stocks.exchange/trade/IC/BTC)
+
+Mining Pools:
+* http://Pool.NoIp.Ro
+* http://miningpool.shop
+* http://blockmunch.club 
+* http://pool.cryptoally.net  
+* http://www.lycheebit.com/  
+* http://antminepool.com 
+
+Resources:
+* Website: https://ignitioncoin.org
+* Block Explorer: http://explorer.ignitioncoin.org
+* White Paper: https://ignitioncoin.org/Ignition-Coin-White-Paper.pdf
+* Discord Chat Channel: https://discord.io/ignitioncoin
+* Github & Source: https://github.com/ignitioncoin
+* Developer Blog: https://www.ignitioncoin.org/index.php/blog/
+* [Hot-Cold Masternode Setup Guide](https://github.com/ignitioncoin/ignitioncoin/wiki/Hot-Cold-Master-Node-Setup-Guide-w--Local-Windows-&-Ubuntu-Linux-VPS)
