@@ -25,8 +25,8 @@ Mining Pools:
 Resources:
 * Website: https://ignitioncoin.org
 * Block Explorer: http://explorer.ignitioncoin.org
+* Night Theme Explorer: https://blockchain.ignitioncoin.org
 * White Paper: https://ignitioncoin.org/Ignition-Coin-White-Paper.pdf
 * Discord Chat Channel: https://discord.io/ignitioncoin
 * Github & Source: https://github.com/ignitioncoin
-* Developer Blog: https://www.ignitioncoin.org/index.php/blog/
 * [Hot-Cold Masternode Setup Guide](https://github.com/ignitioncoin/ignitioncoin/wiki/Hot-Cold-Master-Node-Setup-Guide-w--Local-Windows-&-Ubuntu-Linux-VPS)
