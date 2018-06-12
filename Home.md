@@ -12,6 +12,7 @@ Listed on exchanges:
 [CryptoBridge](https://crypto-bridge.org)
 [Coinexchange](https://www.coinexchange.io/market/IC/BTC)
 [Stocks.Exchange](https://stocks.exchange/trade/IC/BTC)
+[BiteBTC](https://bitebtc.com)
 
 Mining Pools:
 * http://Pool.NoIp.Ro
