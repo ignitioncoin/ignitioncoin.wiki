@@ -116,14 +116,12 @@ Now click on the tab MASTERNODES then CREATE.
 * PRIVKEY= the result from masternode genkey
 * TXHASH= the 1st part of masternode outputs
 * OUTPUTINDEX= the 2nd part of masternode outputs
-* REWARD ADDRESS= address for receiving rewards. This is optional, if empty reward will go to your Masternode address you have created before.
-* Reward%= how many % you want the reward to go into address above.
 
 Click OK. Restart wallet.
 
 This will create a file masternode.conf in your app data folder (press Win Logo + R then enter %appdata%) with with sequence;
 
-_vpsIP:MNport privkey TxHash index RewardAddress:%reward_
+_vpsIP:MNport privkey TxHash index
 
 Back to the MASTERNODES tab you should see the entry you have just created. If not you can try click update at the bottom.
 
