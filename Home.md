@@ -15,11 +15,11 @@ Listed on exchanges:
 [BiteBTC](https://bitebtc.com)
 
 Mining Pools:
-* http://Pool.NoIp.Ro
-* http://miningpool.shop
-* http://blockmunch.club 
-* http://pool.cryptoally.net  
-* http://www.lycheebit.com/  
+* http://zenpool.eu/
+* http://blockmasters.co/
+* http://www.mining-dutch.nl/
+* https://hashfast.me
+* https://hobbyistpool.ddns.net/ignition
 * http://antminepool.com 
 
 Resources:
@@ -29,4 +29,5 @@ Resources:
 * White Paper: https://ignitioncoin.org/Ignition-Coin-White-Paper.pdf
 * Discord Chat Channel: https://discord.io/ignitioncoin
 * Github & Source: https://github.com/ignitioncoin
+* CoinMarketCap: https://coinmarketcap.com/currencies/ignition/
 * [Hot-Cold Masternode Setup Guide](https://github.com/ignitioncoin/ignitioncoin/wiki/Hot-Cold-Master-Node-Setup-Guide-w--Local-Windows-&-Ubuntu-Linux-VPS)
