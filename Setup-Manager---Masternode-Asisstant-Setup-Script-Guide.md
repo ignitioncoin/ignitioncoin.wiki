@@ -9,7 +9,7 @@ When text looks like: `this` - it means it is code/commands to execute in the te
 
 ***
 
-1. Clone the Github repository of Ignition Coin or download the setup-manager.sh script manually to your linux machine (Note: this script is only meant to be run on Ubuntu 16, but may work on other linux machines (not tested!!)
+1. Clone the Github repository of Ignition Coin or download the setup-manager.sh script manually to your linux machine (Note: this script is only meant to be run on Ubuntu 16, but may work on other linux machines (not tested!!))
 
    To clone the repository, install git by running `sudo apt-get install git`
 
