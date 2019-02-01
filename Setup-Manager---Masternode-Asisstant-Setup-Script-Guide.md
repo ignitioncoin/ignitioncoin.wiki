@@ -13,7 +13,9 @@ When text looks like: `this` - it means it is code/commands to execute in the te
 
    To clone the repository, install git by running `sudo apt-get install git`
 
-   Once git is installed, you may clone the repository, by running `git clone https://github.com/ignitioncoin/ignitioncoin`
+   Once git is installed, you may clone the repository, by running 
+
+        `git clone https://github.com/ignitioncoin/ignitioncoin`
 
    ---
 
