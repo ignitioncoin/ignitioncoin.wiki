@@ -1,4 +1,4 @@
-## This Guide is to help using the Setup Manager Script located in the scripts folder of the repo.
+## This Guide is to help using the Setup Manager Script located in the scripts folder of the repository.
 
 ### If you have reached this page after using the setup script, skip to step 5
 
@@ -31,7 +31,7 @@ When text looks like: `this` - it means it is code/commands to execute in the te
 
 5. If you chose to setup a master node, for maximum security we strongly recommend running a controller (cold) wallet on a separate machine. We will only give official support for this method as it is the most secure method. Skip to the end of this guide on instructions for setting up a windows cold wallet for master node use.
 
-6. If you chose to setup a master node, the setup manager will install or compile Ignition software. At the end of the install process, it will ask you to input your masternode genkey. This key is generated in the Controller (Cold) Wallet, just paste it into the terminal and press Enter.
+6. If you chose to setup a master node, the setup manager will install or compile and install Ignition software. At the end of the install process, it will ask you to input your masternode genkey. This key is generated in the Controller (Cold) Wallet, just paste it into the terminal and press Enter.
 
 7. After inputting your master node's genkey, your linux machine is all set. The node will begin to sync after the install process completes, and the installer will give you some basic information about your node, including your IP, the PORT the node is running on, and some basic commands to utilize for monitoring.
 
