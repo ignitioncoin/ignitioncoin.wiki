@@ -1,6 +1,6 @@
 ## This Guide is to help using the Setup Manager Script located in the scripts folder of the repo.
 
-### If you have reached this page after using the setup script, skip to step X
+### If you have reached this page after using the setup script, skip to step 5
 
 
 **The Setup Manager script can assist you in compiling, installing, and backing up Ignition (master)nodes. This script works on Linux by running the script: setup-manager.sh **
