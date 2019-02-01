@@ -15,6 +15,7 @@ Listed on exchanges:
 [BiteBTC](https://bitebtc.com)
 
 Mining Pools:
+* https://ramcoinminingpool.com/
 * http://zenpool.eu/
 * http://blockmasters.co/
 * http://www.mining-dutch.nl/
@@ -30,4 +31,11 @@ Resources:
 * Discord Chat Channel: https://discord.io/ignitioncoin
 * Github & Source: https://github.com/ignitioncoin
 * CoinMarketCap: https://coinmarketcap.com/currencies/ignition/
+* Masternodes.Online: https://masternodes.online/currencies/IC/
+* Sub-Reddit: https://www.reddit.com/r/ignitioncoin/
+* Crypto-Bridge Exchange: https://wallet.crypto-bridge.org/market/BRIDGE.IC_BRIDGE.BTC
+* CoinExchange: https://www.coinexchange.io/market/IC/BTC
+* Cryptopia: https://www.cryptopia.co.nz/Exchange/?market=IC_BTC
+* CryptalDash: https://www.cryptaldash.com/
+* SatoWallet Android/iOS Wallet: https://satowallet.com/
 * [Hot-Cold Masternode Setup Guide](https://github.com/ignitioncoin/ignitioncoin/wiki/Hot-Cold-Master-Node-Setup-Guide-w--Local-Windows-&-Ubuntu-Linux-VPS)
