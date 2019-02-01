@@ -15,7 +15,7 @@ When text looks like: `this` - it means it is code/commands to execute in the te
 
    Once git is installed, you may clone the repository, by running 
 
-        `git clone https://github.com/ignitioncoin/ignitioncoin`
+        git clone https://github.com/ignitioncoin/ignitioncoin
 
    ---
 
