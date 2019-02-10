@@ -2,7 +2,7 @@ In this tutorial, we will run one or more masternodes in a multi-wallet ('hot/co
 A local wallet (on your PC or laptop) will contain the funds for the masternodes and has the ability to start (or actually register) them remotely. This is called the 'cold' part because if the masternodes are running, you can close the client wallet and even shut down your PC.
 The masternode(s) will run on a server 24/7. Therefore they are called the 'hot' part. But the masternode wallets will contain no funds, ever. So your funds will be safe against hackers.
 Your masternode payouts will go to the client, even when it is closed. The money is on the blockchain, after all.
-Before we start your wallet should have at least 3001 IC. 3000 is for the Masternode collateral and the rest is for transfer fee.
+Before we start your wallet should have at least 3000.00001 IC (the extra is for the transaction fee). 3000 is for the Masternode collateral and the rest is for transfer fee.
  
 # Setting up the remote Ignition Coin Wallet On VPS
 
