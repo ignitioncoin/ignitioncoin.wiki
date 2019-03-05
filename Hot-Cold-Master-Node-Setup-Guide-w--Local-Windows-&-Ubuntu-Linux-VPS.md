@@ -77,7 +77,7 @@ You can do this step at anytime, or use alternative firewall software, etc - if 
 
 `sudo apt-get -y install build-essential libssl-dev libdb++-dev libboost-all-dev libcrypto++-dev libqrencode-dev libminiupnpc-dev libgmp-dev libgmp3-dev autoconf autogen automake libtool`
 
-`cd ~/Ignitioncoin/src` 
+`cd ~/ignitioncoin/src` 
 
 `make -f makefile.unix`
 
