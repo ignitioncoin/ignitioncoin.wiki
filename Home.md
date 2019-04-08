@@ -13,8 +13,7 @@ Listed on exchanges:
 [Cryptopia](https://www.cryptopia.co.nz/Exchange/?market=IC_BTC)
 [CryptoBridge](https://crypto-bridge.org)
 [Coinexchange](https://www.coinexchange.io/market/IC/BTC)
-[Stocks.Exchange](https://stocks.exchange/trade/IC/BTC)
-[BiteBTC](https://bitebtc.com)
+
 
 Mining Pools:
 * https://ramcoinminingpool.com/
