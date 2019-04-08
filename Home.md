@@ -1,11 +1,13 @@
 Welcome to the IgnitionCoin wiki!
 
-### **IgnitionCoin is the next generation of store of value on the Blockchain.**
+### **IgnitionCoin is the next generation of payments, microtransactions, decentralization, and SoV on the Blockchain.**
 
 IC has a limited supply of 5,000,000 IC.
 This coin is triple-hybrid. That means IgnitionCoin's network blocks are generated on PoW, PoS and Masternodes.
 IC has a block time of 2 mins, each block 20 MB and the mining algo is Scrypt.
 Minimum number of coins to stake is 1 IC with staking age ~30 mins. Masternode collateral is 3000 IC.
+
+Note: The information on this page may be outdated. 
 
 Listed on exchanges:
 [Cryptopia](https://www.cryptopia.co.nz/Exchange/?market=IC_BTC)
