@@ -5,6 +5,7 @@ Sometimes, the chain has trouble syncing in the wallet. There are several reason
 
 ### On Windows:
 Start by opening the Ignition data directory folder, by typing %APPDATA%/Ignition in windows explorer bar like so,
+
 ![This is how your windows explorer bar should look](https://ignitioncoin.org/images/appdata-example.png)
 
 then, right click on Ignition.conf, and click `Open with..` option and select Notepad
