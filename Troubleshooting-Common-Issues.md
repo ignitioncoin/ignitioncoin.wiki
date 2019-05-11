@@ -14,7 +14,7 @@ Then go to Chainz Explorer page (other explorer websites have their own form of 
 
 ![](https://ignitioncoin.org/images/chainz-node-list-1.png)
 
-Then from the node list page, copy and paste all or some of the lines from there, (I'd suggest at least 5 or 10), and paste the lines into the Ignition.conf file (in notepad), and then save and close the conf file.
+Then from the node list page, copy all or some of the lines from there, (I'd suggest at least 5 or 10), and paste the lines into the Ignition.conf file (in notepad), and then save and close the conf file.
 
 ![](https://ignitioncoin.org/images/chainz-node-list-2.png)
 
