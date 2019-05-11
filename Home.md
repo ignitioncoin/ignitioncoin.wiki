@@ -7,6 +7,8 @@ This coin is triple-hybrid. That means IgnitionCoin's network blocks are generat
 IC has a block time of 2 mins, each block 20 MB and the mining algo is Scrypt.
 Minimum number of coins to stake is 1 IC with staking age ~30 mins. Masternode collateral is 3000 IC.
 
+For common troubleshooting issues, please check this page: https://github.com/ignitioncoin/ignitioncoin/wiki/Troubleshooting-Common-Issues
+
 Note: The information on this page may be outdated. 
 
 Listed on exchanges:
