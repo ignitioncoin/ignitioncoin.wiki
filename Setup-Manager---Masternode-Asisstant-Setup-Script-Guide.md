@@ -3,7 +3,7 @@
 ### If you have reached this page after using the setup script, skip to step 5
 
 
-**The Setup Manager script can assist you in compiling, installing, and backing up Ignition (master)nodes. This script works on Linux by running the script: setup-manager.sh **
+**The Setup Manager script can assist you in compiling, installing, and backing up Ignition nodes, as well as setting up a masternode (hot/cold masternode). This script works on Linux by running the script: setup-manager.sh **
 
 When text looks like: `this` - it means it is code/commands to execute in the terminal of your machine/vps.
 
