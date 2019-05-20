@@ -4,7 +4,7 @@ Welcome to the IgnitionCoin wiki!
 
 IC has a limited supply of 5,000,000 IC.
 This coin is triple-hybrid. That means IgnitionCoin's network blocks are generated on PoW, PoS and Masternodes.
-IC has a block time of 2 mins, each block 20 MB and the mining algo is Scrypt.
+IC has a block time of 2 mins, each block's maximum size is 20 MB and the mining algo is Neoscrypt.
 Minimum number of coins to stake is 1 IC with staking age ~30 mins. Masternode collateral is 3000 IC.
 
 For common troubleshooting issues, please check this page: https://github.com/ignitioncoin/ignitioncoin/wiki/Troubleshooting-Common-Issues
